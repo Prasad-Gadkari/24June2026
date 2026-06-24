@@ -1,0 +1,15 @@
+Generate allure reports
+------------------------
+
+# install/update allure
+cmd >python -m python -m pip install allure-pytest
+
+# after installation if you want to generate allure-reports
+cmd>python -m pytest --alluredir=allure-results -s
+
+
+# This will create allure-results
+cmd>allure serve allure-results
+
+# before execute second time remove 
+cmd>rmdir allure-results

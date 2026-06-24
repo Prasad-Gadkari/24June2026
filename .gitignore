@@ -1,0 +1,14 @@
+﻿# Ignore Python cache and environment files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+ENV/
+.idea/
+.vscode/
+pytest_cache/
+allure-results/
+
