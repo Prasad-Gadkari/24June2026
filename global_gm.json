@@ -1,0 +1,14 @@
+{
+  "base_url": "https://rahulshettyacademy.com",
+  "key": "qaclick123",
+  "place_id": "1796723d868d2c7d4aff3511904e99d7",
+  "responses": [
+    {
+      "status": "OK",
+      "place_id": "d5ae097fb6ba9d79ae2147ab0b69f1b9",
+      "scope": "APP",
+      "reference": "279033fbb33774fca79b6653cf70a6e7279033fbb33774fca79b6653cf70a6e7",
+      "id": "279033fbb33774fca79b6653cf70a6e7"
+    }
+  ]
+}
